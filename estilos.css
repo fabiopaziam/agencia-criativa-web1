@@ -1,0 +1,208 @@
+/* ===== RESET E BASE ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background: #fafafa;
+}
+
+/* ===== CABEÇALHO ===== */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+    background: #111;
+    color: #fff;
+    position: relative;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+.logo {
+    font-weight: bold;
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+}
+nav ul {
+    display: flex;
+    list-style: none;
+}
+nav ul li {
+    margin-left: 1.5rem;
+}
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+nav ul li a:hover {
+    color: #f9d423;
+}
+
+/* ===== BOTÃO MENU MOBILE ===== */
+.menu-toggle {
+    display: none;
+    font-size: 2rem;
+    cursor: pointer;
+}
+
+/* ===== BANNER ===== */
+.banner {
+    background: linear-gradient(135deg, #ff4e50, #f9d423);
+    color: #fff;
+    text-align: center;
+    padding: 12vh 5%;
+}
+.banner h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+.banner p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+/* ===== SOBRE ===== */
+.sobre {
+    padding: 4rem 5%;
+    background: #fff;
+    text-align: center;
+}
+.sobre h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+.sobre p {
+    max-width: 700px;
+    margin: auto;
+    font-size: 1.1rem;
+}
+
+/* ===== SERVIÇOS ===== */
+.servicos {
+    padding: 4rem 5%;
+    background: #f4f4f4;
+    text-align: center;
+}
+.servicos h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}
+.grid-servicos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+}
+.card {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    font-weight: bold;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+/* ===== DEPOIMENTOS ===== */
+.depoimentos {
+    padding: 4rem 5%;
+    background: #fff;
+    text-align: center;
+}
+.depoimentos h2 {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+}
+blockquote {
+    margin-bottom: 1rem;
+    font-style: italic;
+    background: #f9f9f9;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+/* ===== CONTATO ===== */
+.contato {
+    padding: 4rem 5%;
+    background: #f4f4f4;
+    text-align: center;
+}
+.contato h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+    margin: auto;
+}
+input, textarea {
+    margin-bottom: 1rem;
+    padding: 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+input:focus, textarea:focus {
+    border-color: #ff4e50;
+}
+button {
+    padding: 0.8rem;
+    border: none;
+    background: linear-gradient(135deg, #ff4e50, #f9d423);
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: opacity 0.3s ease;
+}
+button:hover {
+    opacity: 0.9;
+}
+
+/* ===== RODAPÉ ===== */
+footer {
+    text-align: center;
+    padding: 1rem;
+    background: #111;
+    color: white;
+    font-size: 0.9rem;
+}
+
+/* ===== RESPONSIVIDADE ===== */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        display: none;
+        background: #111;
+        position: absolute;
+        top: 60px;
+        right: 5%;
+        padding: 1rem;
+        border-radius: 5px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    nav ul li {
+        margin: 0.5rem 0;
+    }
+    .menu-toggle {
+        display: block;
+    }
+    nav.ativo ul {
+        display: flex;
+    }
+}
